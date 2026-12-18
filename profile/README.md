@@ -20,6 +20,19 @@ Choose a brief on AceStack AI, open the pinned code, and use the CLI to connect 
 - [Download the CLI and checksum](https://github.com/AceStack-AI/acestack-cli/releases/latest)
 - [Read the CLI setup](https://github.com/AceStack-AI/acestack-cli#readme)
 
+### Projects
+
+| Project | Role |
+| --- | --- |
+| [AI Product Workbench](https://github.com/AceStack-AI/ai-product-workbench) | AI Product Engineer |
+| [RAG Support Service](https://github.com/AceStack-AI/rag-support-service) | Applied AI Engineer |
+| [Evaluation Release Pipeline](https://github.com/AceStack-AI/eval-release-pipeline) | AI Evaluation Engineer |
+| [Inference Gateway](https://github.com/AceStack-AI/inference-gateway) | AI Infrastructure Engineer |
+| [Customer Delivery Connector](https://github.com/AceStack-AI/customer-delivery-connector) | Forward Deployed Engineer |
+| [Agent Workflow Runtime](https://github.com/AceStack-AI/agent-workflow-runtime) | Agent Engineer |
+| [Service Notice Board](https://github.com/AceStack-AI/ai-native-app-codebase) | AI-native Software Engineer |
+| [ML Training and Serving Lab](https://github.com/AceStack-AI/ml-training-serving-lab) | ML Engineer |
+
 ### Quick Labs
 
 | Brief | Pinned code |
